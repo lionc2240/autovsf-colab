@@ -1,6 +1,13 @@
 # Lấy antigravity-oauth-token và settings.json
 
-#### **Bước 1:** Lấy 2 files `antigravity-oauth-token` và `settings.json`
+Mục lục:
+- [Bước 1: Lấy 2 file](#lay-file)
+- [Bước 2: Lưu vào Drive](#luu-drive)
+- [Bước 3: Copy vào Colab](#copy-colab)
+- [Kiểm tra token và xử lý lỗi](#kiem-tra-token)
+
+<a id="lay-file"></a>
+## Bước 1: Lấy 2 file `antigravity-oauth-token` và `settings.json`
 
 - **Cách 1:**
   - **Windows**:
@@ -14,6 +21,22 @@
   + `/root/.gemini/antigravity-cli/antigravity-oauth-token`
   + `/root/.gemini/antigravity-cli/settings.json`
 
-#### **Bước 2:** Lưu sẵn 2 files vào Drive `/content/drive/MyDrive/antigravity-cli/`
+Lưu ý: không chia sẻ token công khai.
 
-#### **Bước 3:** Copy vào `/root/.gemini/antigravity-cli`.
+<a id="luu-drive"></a>
+## Bước 2: Lưu sẵn 2 file vào Drive
+
+Đặt vào `/content/drive/MyDrive/antigravity-cli/`
+
+<a id="copy-colab"></a>
+## Bước 3: Copy vào `/root/.gemini/antigravity-cli`
+
+Chạy cell "Bước 3: Copy `antigravity-oauth-token` và `settings.json` từ Drive" trong notebook.
+
+<a id="kiem-tra-token"></a>
+## Kiểm tra token và xử lý lỗi
+
+Nếu cell báo không tìm thấy file:
+- Tên file phải đúng `antigravity-oauth-token` và `settings.json` (không có đuôi thừa).
+- Thư mục trên Drive phải đúng `MyDrive/antigravity-cli/` (không lồng thêm thư mục).
+- Đã chạy cell mount Google Drive trước đó chưa.
